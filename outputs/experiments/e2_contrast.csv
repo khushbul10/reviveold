@@ -1,0 +1,11 @@
+degradation,method,MSE,MAE,PSNR,SSIM,time_s
+contrast,No enhancement,1242.4364,29.0339,18.0636,0.7733,0.0000
+contrast,Global HE,2207.9959,34.1495,16.6463,0.7659,0.0084
+contrast,"CLAHE (2.0, 8x8)",964.0118,25.6691,18.8847,0.8508,0.0025
+contrast,Contrast stretch,549.5005,16.4250,23.0195,0.9290,0.0032
+contrast,Gamma 0.7,2177.9062,38.1449,15.0243,0.7128,0.0019
+brightness,No enhancement,3181.9143,52.7701,13.1439,0.5466,0.0000
+brightness,Global HE,2168.7775,36.7496,15.5488,0.6256,0.0020
+brightness,"CLAHE (2.0, 8x8)",1531.6739,33.5254,16.3991,0.6721,0.0024
+brightness,Contrast stretch,1163.9439,29.2711,17.8123,0.6764,0.0032
+brightness,Gamma 0.7,1185.9084,32.0466,17.5308,0.7375,0.0020

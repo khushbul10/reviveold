@@ -1,0 +1,9 @@
+degradation,method,MSE,MAE,PSNR,SSIM,time_s
+gaussian_noise,No filter,212.5862,11.5189,24.8596,0.4745,0.0000
+gaussian_noise,Median 3x3,93.4403,6.6661,28.4945,0.7042,0.0004
+gaussian_noise,Gaussian 5x5,83.7837,5.9909,29.0536,0.7743,0.0007
+gaussian_noise,Bilateral d=9,47.5441,4.9240,31.4969,0.8227,0.0055
+salt_pepper,No filter,637.1080,3.8012,20.1052,0.5106,0.0000
+salt_pepper,Median 3x3,53.0844,2.9533,31.1423,0.9043,0.0004
+salt_pepper,Gaussian 5x5,123.6997,6.4654,27.3199,0.6909,0.0006
+salt_pepper,Bilateral d=9,632.0589,6.7123,20.1447,0.4705,0.0049

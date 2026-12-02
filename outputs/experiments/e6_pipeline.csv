@@ -1,0 +1,9 @@
+method,MSE,MAE,PSNR,SSIM,time_s
+Damaged input,1145.3674,21.9993,17.6766,0.6246,0.0000
+Denoise only,1132.8706,22.2760,17.7270,0.6727,0.0033
+Inpaint only (auto mask),735.0797,19.8826,19.9211,0.6537,0.0743
+Contrast only (stretch),1194.1765,21.6517,17.4751,0.6391,0.0060
+Full pipeline (auto mask),1375.0564,26.3893,17.8282,0.7122,0.0966
+"Full pipeline, no colour correction",798.7673,20.6435,19.5245,0.7361,0.0839
+Full pipeline (CLAHE),1503.0899,30.0406,17.0267,0.6075,0.0926
+Full pipeline (GT mask),435.7892,15.4768,22.6175,0.7616,0.0293

@@ -1,0 +1,41 @@
+image,degradation,method,MSE,MAE,PSNR,SSIM,time_s
+astronaut,combined,Damaged input,1403.9604,27.4990,16.6573,0.5949,0.0000
+astronaut,combined,Denoise only,1368.8941,27.6671,16.7671,0.6508,0.0044
+astronaut,combined,Inpaint only (auto mask),1158.5854,26.5243,17.4915,0.6075,0.0914
+astronaut,combined,Contrast only (stretch),1387.9412,26.6896,16.7071,0.6045,0.0065
+astronaut,combined,Full pipeline (auto mask),1068.1066,28.0883,17.8447,0.6836,0.1091
+astronaut,combined,"Full pipeline, no colour correction",822.8701,23.4168,18.9775,0.6936,0.0971
+astronaut,combined,Full pipeline (CLAHE),1338.7726,30.1000,16.8637,0.6343,0.1078
+astronaut,combined,Full pipeline (GT mask),346.8987,13.4346,22.7288,0.7872,0.0449
+camera,combined,Damaged input,1458.7428,26.8636,16.4910,0.6160,0.0000
+camera,combined,Denoise only,1440.4774,27.5178,16.5457,0.6389,0.0026
+camera,combined,Inpaint only (auto mask),1001.7706,24.6426,18.1231,0.6431,0.0668
+camera,combined,Contrast only (stretch),1550.4727,27.9947,16.2262,0.6338,0.0059
+camera,combined,Full pipeline (auto mask),637.1378,15.5237,20.0885,0.7347,0.0898
+camera,combined,"Full pipeline, no colour correction",637.1378,15.5237,20.0885,0.7347,0.0756
+camera,combined,Full pipeline (CLAHE),1350.4852,28.8928,16.8259,0.5136,0.0738
+camera,combined,Full pipeline (GT mask),195.7908,10.9643,25.2129,0.7294,0.0200
+coffee,combined,Damaged input,1212.2229,22.0965,17.2950,0.6222,0.0000
+coffee,combined,Denoise only,1239.0963,22.7241,17.1998,0.6273,0.0031
+coffee,combined,Inpaint only (auto mask),743.4391,19.9894,19.4183,0.6399,0.0665
+coffee,combined,Contrast only (stretch),1249.1920,19.8736,17.1645,0.6717,0.0055
+coffee,combined,Full pipeline (auto mask),2728.8390,37.9857,13.7710,0.6640,0.1176
+coffee,combined,"Full pipeline, no colour correction",641.8391,15.3386,20.0565,0.7541,0.1015
+coffee,combined,Full pipeline (CLAHE),3164.7375,45.3531,13.1274,0.5605,0.1104
+coffee,combined,Full pipeline (GT mask),203.7966,10.8898,25.0388,0.7859,0.0268
+chelsea,combined,Damaged input,877.6975,16.2625,18.6974,0.6689,0.0000
+chelsea,combined,Denoise only,843.5091,15.9910,18.8699,0.7089,0.0018
+chelsea,combined,Inpaint only (auto mask),349.7552,12.8304,22.6932,0.7322,0.0544
+chelsea,combined,Contrast only (stretch),951.8279,16.8903,18.3452,0.6729,0.0041
+chelsea,combined,Full pipeline (auto mask),2073.2271,36.1869,14.9643,0.7516,0.0587
+chelsea,combined,"Full pipeline, no colour correction",1491.5390,34.1922,16.3945,0.7750,0.0646
+chelsea,combined,Full pipeline (CLAHE),1089.7223,26.5019,17.7576,0.7379,0.0665
+chelsea,combined,Full pipeline (GT mask),1033.1831,27.2458,17.9890,0.7795,0.0239
+rocket,combined,Damaged input,774.2132,17.2751,19.2422,0.6207,0.0000
+rocket,combined,Denoise only,772.3764,17.4798,19.2525,0.7376,0.0044
+rocket,combined,Inpaint only (auto mask),421.8484,15.4264,21.8792,0.6458,0.0925
+rocket,combined,Contrast only (stretch),831.4486,16.8105,18.9324,0.6124,0.0079
+rocket,combined,Full pipeline (auto mask),367.9715,14.1618,22.4727,0.7268,0.1079
+rocket,combined,"Full pipeline, no colour correction",400.4505,14.7461,22.1053,0.7231,0.0809
+rocket,combined,Full pipeline (CLAHE),571.7317,19.3554,20.5589,0.5911,0.1045
+rocket,combined,Full pipeline (GT mask),399.2767,14.8497,22.1181,0.7259,0.0310

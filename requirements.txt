@@ -1,0 +1,17 @@
+# ReviveOld - classical DIP photo restoration
+# Core image processing
+opencv-python>=4.10
+numpy>=1.26
+scikit-image>=0.22
+pillow>=10.0
+
+# Visualisation / data
+matplotlib>=3.8
+pandas>=2.1
+
+# Frontend
+streamlit>=1.53            # required by streamlit-drawable-canvas 0.13 (components v2)
+streamlit-drawable-canvas>=0.13
+
+# Testing
+pytest>=8.0

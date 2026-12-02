@@ -1,0 +1,10 @@
+degradation,method,MSE,MAE,PSNR,SSIM,time_s
+scratches,Damaged input,516.0279,3.5390,21.4116,0.9243,0.0000
+scratches,Telea,11.8322,0.4302,38.0877,0.9855,0.0147
+scratches,Navier-Stokes,12.0384,0.4180,37.9865,0.9858,0.0115
+bright_spots,Damaged input,117.6936,0.7042,27.5908,0.9798,0.0000
+bright_spots,Telea,1.5100,0.0579,47.8495,0.9981,0.0050
+bright_spots,Navier-Stokes,1.2520,0.0513,48.7274,0.9983,0.0037
+dark_spots,Damaged input,56.0236,0.4268,31.3944,0.9848,0.0000
+dark_spots,Telea,1.6658,0.0640,46.3504,0.9979,0.0053
+dark_spots,Navier-Stokes,1.5830,0.0598,46.5968,0.9981,0.0037

@@ -1,0 +1,26 @@
+image,degradation,method,MSE,MAE,PSNR,SSIM,time_s
+astronaut,blur_sigma1.5,No sharpening,137.0130,5.9725,26.7632,0.8762,0.0000
+astronaut,blur_sigma1.5,Unsharp a=1.0,91.7086,4.7348,28.5067,0.9072,0.0045
+astronaut,blur_sigma1.5,Unsharp a=2.0,80.2671,4.6976,29.0854,0.9112,0.0049
+astronaut,blur_sigma1.5,Laplacian 0.5,79.5618,4.5732,29.1238,0.9146,0.0048
+astronaut,blur_sigma1.5,Laplacian 1.0,90.3083,5.5099,28.5735,0.8989,0.0056
+camera,blur_sigma1.5,No sharpening,119.7746,5.6811,27.3472,0.8025,0.0000
+camera,blur_sigma1.5,Unsharp a=1.0,87.0464,4.8716,28.7333,0.8393,0.0028
+camera,blur_sigma1.5,Unsharp a=2.0,77.5984,4.8026,29.2323,0.8541,0.0029
+camera,blur_sigma1.5,Laplacian 0.5,77.5962,4.7258,29.2324,0.8552,0.0033
+camera,blur_sigma1.5,Laplacian 1.0,79.7648,5.1009,29.1127,0.8606,0.0023
+coffee,blur_sigma1.5,No sharpening,138.0523,6.1670,26.7304,0.7912,0.0000
+coffee,blur_sigma1.5,Unsharp a=1.0,111.9218,5.6252,27.6417,0.8218,0.0029
+coffee,blur_sigma1.5,Unsharp a=2.0,104.7549,5.6180,27.9291,0.8325,0.0030
+coffee,blur_sigma1.5,Laplacian 0.5,104.9263,5.5412,27.9220,0.8341,0.0038
+coffee,blur_sigma1.5,Laplacian 1.0,112.5607,6.1527,27.6169,0.8274,0.0044
+chelsea,blur_sigma1.5,No sharpening,48.4892,4.3729,31.2744,0.8488,0.0000
+chelsea,blur_sigma1.5,Unsharp a=1.0,36.4784,3.7665,32.5104,0.8829,0.0020
+chelsea,blur_sigma1.5,Unsharp a=2.0,33.3912,3.7137,32.8945,0.8988,0.0019
+chelsea,blur_sigma1.5,Laplacian 0.5,32.8361,3.6143,32.9673,0.8998,0.0020
+chelsea,blur_sigma1.5,Laplacian 1.0,41.5430,4.4114,31.9458,0.8990,0.0027
+rocket,blur_sigma1.5,No sharpening,99.5799,4.0136,28.1491,0.8505,0.0000
+rocket,blur_sigma1.5,Unsharp a=1.0,87.7461,4.0168,28.6985,0.8617,0.0049
+rocket,blur_sigma1.5,Unsharp a=2.0,83.0881,4.0977,28.9354,0.8648,0.0046
+rocket,blur_sigma1.5,Laplacian 0.5,82.8820,4.0143,28.9462,0.8677,0.0051
+rocket,blur_sigma1.5,Laplacian 1.0,85.0357,4.3688,28.8348,0.8614,0.0054

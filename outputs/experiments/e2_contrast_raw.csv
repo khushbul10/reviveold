@@ -1,0 +1,51 @@
+image,degradation,method,MSE,MAE,PSNR,SSIM,time_s
+astronaut,contrast,No enhancement,2002.2791,40.1165,15.1156,0.6736,0.0000
+astronaut,contrast,Global HE,603.6163,15.8763,20.3232,0.9180,0.0337
+astronaut,contrast,"CLAHE (2.0, 8x8)",1128.1437,30.1009,17.6072,0.7732,0.0027
+astronaut,contrast,Contrast stretch,333.3006,10.8718,22.9024,0.9499,0.0038
+astronaut,contrast,Gamma 0.7,2963.9046,44.7304,13.4122,0.6309,0.0020
+astronaut,brightness,No enhancement,3029.9833,48.7476,13.3164,0.6881,0.0000
+astronaut,brightness,Global HE,1027.0610,24.5989,18.0148,0.7585,0.0022
+astronaut,brightness,"CLAHE (2.0, 8x8)",1418.1415,30.0301,16.6136,0.7210,0.0028
+astronaut,brightness,Contrast stretch,1136.6797,28.5305,17.5744,0.7894,0.0027
+astronaut,brightness,Gamma 0.7,992.9821,27.6060,18.1614,0.8403,0.0017
+camera,contrast,No enhancement,1641.9027,35.6152,15.9773,0.7604,0.0000
+camera,contrast,Global HE,419.5108,16.9690,21.9034,0.8391,0.0003
+camera,contrast,"CLAHE (2.0, 8x8)",1447.2905,31.9698,16.5252,0.8431,0.0006
+camera,contrast,Contrast stretch,60.6719,6.7234,30.3009,0.9816,0.0015
+camera,contrast,Gamma 0.7,2724.5586,39.7649,13.7778,0.7012,0.0004
+camera,brightness,No enhancement,3314.3246,54.0467,12.9269,0.6348,0.0000
+camera,brightness,Global HE,2581.5506,41.7424,14.0120,0.5173,0.0004
+camera,brightness,"CLAHE (2.0, 8x8)",2175.3911,41.6928,14.7554,0.6647,0.0006
+camera,brightness,Contrast stretch,729.6859,23.0945,19.4994,0.6918,0.0016
+camera,brightness,Gamma 0.7,1146.1622,32.8513,17.5383,0.7107,0.0003
+coffee,contrast,No enhancement,1661.4299,35.8907,15.9260,0.7096,0.0000
+coffee,contrast,Global HE,1669.9214,33.6295,15.9038,0.7724,0.0017
+coffee,contrast,"CLAHE (2.0, 8x8)",1381.9361,32.3030,16.7259,0.7944,0.0023
+coffee,contrast,Contrast stretch,747.9010,22.0984,19.3924,0.8903,0.0033
+coffee,contrast,Gamma 0.7,2564.5702,43.4838,14.0407,0.6439,0.0022
+coffee,brightness,No enhancement,2851.2982,48.5294,13.5804,0.5023,0.0000
+coffee,brightness,Global HE,875.6186,24.2906,18.7077,0.6954,0.0025
+coffee,brightness,"CLAHE (2.0, 8x8)",1325.6648,29.7919,16.9065,0.7190,0.0028
+coffee,brightness,Contrast stretch,1091.3763,28.2159,17.7511,0.7377,0.0041
+coffee,brightness,Gamma 0.7,810.4085,25.0576,19.0438,0.7851,0.0026
+chelsea,contrast,No enhancement,540.8170,19.0855,20.8003,0.8284,0.0000
+chelsea,contrast,Global HE,2086.7471,39.1217,14.9361,0.6660,0.0025
+chelsea,contrast,"CLAHE (2.0, 8x8)",430.7745,16.7106,21.7883,0.9472,0.0027
+chelsea,contrast,Contrast stretch,1440.6433,32.8803,16.5452,0.8786,0.0029
+chelsea,contrast,Gamma 0.7,1426.3741,31.0725,16.5885,0.7731,0.0014
+chelsea,brightness,No enhancement,3982.1304,62.3115,12.1296,0.6400,0.0000
+chelsea,brightness,Global HE,1878.5966,38.0123,15.3925,0.6470,0.0024
+chelsea,brightness,"CLAHE (2.0, 8x8)",1086.1521,27.5619,17.7719,0.7516,0.0024
+chelsea,brightness,Contrast stretch,757.4915,22.6623,19.3370,0.8024,0.0036
+chelsea,brightness,Gamma 0.7,1251.5073,34.6788,17.1565,0.8782,0.0018
+rocket,contrast,No enhancement,365.7535,14.4614,22.4989,0.8945,0.0000
+rocket,contrast,Global HE,6260.1838,65.1509,10.1649,0.6342,0.0036
+rocket,contrast,"CLAHE (2.0, 8x8)",431.9143,17.2614,21.7768,0.8963,0.0041
+rocket,contrast,Contrast stretch,164.9856,9.5511,25.9563,0.9446,0.0046
+rocket,contrast,Gamma 0.7,1210.1235,31.6728,17.3025,0.8150,0.0035
+rocket,brightness,No enhancement,2731.8349,50.2155,13.7663,0.2678,0.0000
+rocket,brightness,Global HE,4481.0608,55.1037,11.6170,0.5098,0.0027
+rocket,brightness,"CLAHE (2.0, 8x8)",1653.0200,38.5505,15.9480,0.5040,0.0034
+rocket,brightness,Contrast stretch,2104.4863,43.8522,14.8993,0.3610,0.0040
+rocket,brightness,Gamma 0.7,1728.4816,40.0393,15.7542,0.4733,0.0033

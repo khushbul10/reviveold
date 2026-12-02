@@ -1,0 +1,46 @@
+image,degradation,method,MSE,MAE,PSNR,SSIM,time_s
+astronaut,scratches,Damaged input,701.3299,3.9357,19.6716,0.9283,0.0000
+astronaut,scratches,Telea,13.5486,0.4328,36.8118,0.9880,0.0154
+astronaut,scratches,Navier-Stokes,15.9429,0.4399,36.1051,0.9877,0.0135
+astronaut,bright_spots,Damaged input,112.5238,0.5736,27.6184,0.9857,0.0000
+astronaut,bright_spots,Telea,1.4886,0.0534,46.4032,0.9985,0.0052
+astronaut,bright_spots,Navier-Stokes,1.1677,0.0455,47.4574,0.9988,0.0042
+astronaut,dark_spots,Damaged input,63.1782,0.4145,30.1251,0.9877,0.0000
+astronaut,dark_spots,Telea,2.1703,0.0651,44.7656,0.9985,0.0065
+astronaut,dark_spots,Navier-Stokes,2.0643,0.0607,44.9831,0.9986,0.0042
+camera,scratches,Damaged input,355.9146,2.6810,22.6173,0.9402,0.0000
+camera,scratches,Telea,21.3141,0.5749,34.8441,0.9802,0.0119
+camera,scratches,Navier-Stokes,19.7533,0.5449,35.1744,0.9811,0.0062
+camera,bright_spots,Damaged input,68.7256,0.4285,29.7596,0.9865,0.0000
+camera,bright_spots,Telea,2.5423,0.0631,44.0785,0.9984,0.0035
+camera,bright_spots,Navier-Stokes,2.0288,0.0564,45.0584,0.9986,0.0023
+camera,dark_spots,Damaged input,64.9775,0.4143,30.0032,0.9880,0.0000
+camera,dark_spots,Telea,1.8735,0.0569,45.4043,0.9981,0.0032
+camera,dark_spots,Navier-Stokes,1.8297,0.0540,45.5071,0.9982,0.0022
+coffee,scratches,Damaged input,672.1074,4.0514,19.8564,0.9299,0.0000
+coffee,scratches,Telea,9.9353,0.3834,38.1590,0.9850,0.0106
+coffee,scratches,Navier-Stokes,9.8654,0.3710,38.1897,0.9857,0.0092
+coffee,bright_spots,Damaged input,113.1073,0.6202,27.5959,0.9832,0.0000
+coffee,bright_spots,Telea,1.9524,0.0616,45.2250,0.9978,0.0038
+coffee,bright_spots,Navier-Stokes,1.6048,0.0544,46.0766,0.9982,0.0029
+coffee,dark_spots,Damaged input,49.5798,0.3267,31.1778,0.9891,0.0000
+coffee,dark_spots,Telea,1.4938,0.0561,46.3879,0.9983,0.0036
+coffee,dark_spots,Navier-Stokes,1.4539,0.0522,46.5053,0.9984,0.0037
+chelsea,scratches,Damaged input,636.4394,5.0828,20.0932,0.8858,0.0000
+chelsea,scratches,Telea,11.0479,0.6085,37.6980,0.9798,0.0142
+chelsea,scratches,Navier-Stokes,11.2534,0.5966,37.6180,0.9798,0.0105
+chelsea,bright_spots,Damaged input,165.4100,1.1913,25.9452,0.9622,0.0000
+chelsea,bright_spots,Telea,1.4365,0.0984,46.5579,0.9961,0.0051
+chelsea,bright_spots,Navier-Stokes,1.3616,0.0903,46.7904,0.9965,0.0035
+chelsea,dark_spots,Damaged input,89.5786,0.7934,28.6088,0.9710,0.0000
+chelsea,dark_spots,Telea,2.2139,0.1177,44.6793,0.9956,0.0049
+chelsea,dark_spots,Navier-Stokes,2.0465,0.1114,45.0206,0.9959,0.0033
+rocket,scratches,Damaged input,214.3483,1.9442,24.8196,0.9371,0.0000
+rocket,scratches,Telea,3.3154,0.1514,42.9255,0.9944,0.0216
+rocket,scratches,Navier-Stokes,3.3771,0.1375,42.8454,0.9949,0.0180
+rocket,bright_spots,Damaged input,128.7011,0.7076,27.0350,0.9814,0.0000
+rocket,bright_spots,Telea,0.1303,0.0131,56.9827,0.9996,0.0073
+rocket,bright_spots,Navier-Stokes,0.0972,0.0098,58.2541,0.9997,0.0054
+rocket,dark_spots,Damaged input,12.8039,0.1852,37.0574,0.9882,0.0000
+rocket,dark_spots,Telea,0.5776,0.0240,50.5149,0.9991,0.0081
+rocket,dark_spots,Navier-Stokes,0.5203,0.0206,50.9680,0.9993,0.0052

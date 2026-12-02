@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Generated data (regenerate with: python -m evaluation.experiments --generate)
+dataset/original/*
+dataset/damaged/*
+dataset/masks/*
+dataset/test/*
+outputs/*
+!dataset/**/.gitkeep
+!outputs/.gitkeep
+# Measured experiment results are committed so the docs can reference them
+!outputs/experiments/
+outputs/experiments/*
+!outputs/experiments/*.csv
+!outputs/experiments/*.png
+!outputs/experiments/*.md
+dataset/manifest.csv
